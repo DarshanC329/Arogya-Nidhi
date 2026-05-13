@@ -33,3 +33,4 @@ This folder contains a complete offline Android app implementation.
 5. Run app module `app`.
 
 No backend, PostgreSQL, or API calls are required.
+# Arogya-Nidhi
